@@ -1,0 +1,4 @@
+guru-*.md
+node_modules/
+.env
+*.log
